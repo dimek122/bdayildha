@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mafia Dossier: Restricted Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="bloodCanvas"></canvas>
+    <div class="fog-container"></div>
+
+    <div class="frame-container" id="mainFrame">
+        <div class="ornament top"></div>
+        
+        <h1 class="glitch">CONFIDENTIAL</h1>
+        <p class="subtitle">Enter the secret key to unlock her file.</p>
+
+        <div class="input-area">
+            <input type="password" id="secretInput" placeholder="Enter Access Code..." autocomplete="off">
+            <button id="unlockBtn">DECRYPT</button>
+        </div>
+
+        <div id="resultArea" class="hidden">
+    <div class="divider"></div>
+    <div class="letter-container">
+        <p id="personalNote" class="birth-msg">
+            </p>
+    </div>
+    <h2 class="hbd">HAPPY BIRTHDAY, ILDHA.</h2>
+</div>
+
+        <div class="ornament bottom"></div>
+    </div>
+
+    <audio id="bgm" loop>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
